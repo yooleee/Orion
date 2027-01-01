@@ -8,6 +8,8 @@ delivers them to designated **reviewers** (stakeholders, collaborators, or mento
 Discord and Slack. Collectors read your local files; only delivery makes an outbound call.
 Reports are previewed in your terminal before anything is sent.
 
+[Explore the public Orion showcase](https://project-orion.fly.dev/showcase)
+
 **How it works.** You point Orion at a project and run `orion report`. It gathers what changed
 since your last update (new commits, finished to-dos, notes), summarizes the raw git activity into
 plain prose with Claude, and shows you the result in your terminal. On your approval it posts the
